@@ -1,0 +1,6 @@
+bin/cluster-crawl
+bin/cluster-crawl-clil
+bin/cluster-crawl.exe
+tests/out/
+*.o
+*.tmp
