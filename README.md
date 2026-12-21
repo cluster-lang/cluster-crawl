@@ -1,5 +1,7 @@
 # `cluster-crawl` v2.0.0
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 A fast, zero-dependency, pure-Cluster **Broken Link, CSS/Image, Sitemap, `robots.txt` & SEO Graph Auditor** for static websites (`cluster-ssg`, Hugo, Jekyll, Astro `dist/` folders) compiled into a single **139 KB** native binary.
 
 ---
